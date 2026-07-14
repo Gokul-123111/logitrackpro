@@ -1,0 +1,6 @@
+{
+  "name": "LogiTrack Pro",
+  "description": "A comprehensive end-to-end full-stack logistics and fleet management platform featuring real-time shipment booking, live status tracking, driver and vehicle management, and user roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
